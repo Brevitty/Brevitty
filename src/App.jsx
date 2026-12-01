@@ -25,6 +25,7 @@ const RegisterGrantsPage = lazy(() => import('./pages/register/RegisterGrantsPag
 const RegisterStartupJunctionPage = lazy(() => import('./pages/register/RegisterStartupJunctionPage.jsx'))
 const RegisterStartupArenaPage = lazy(() => import('./pages/register/RegisterStartupArenaPage.jsx'))
 const RegisterMentorshipPage = lazy(() => import('./pages/register/RegisterMentorshipPage.jsx'))
+const BootcampPage = lazy(() => import('./pages/BootcampPage.jsx'))
 const HubGate = lazy(() => import('./pages/hub/HubGate.jsx'))
 const HubIndexPage = lazy(() => import('./pages/hub/HubIndexPage.jsx'))
 const HubChoosePage = lazy(() => import('./pages/hub/HubChoosePage.jsx'))
@@ -77,6 +78,8 @@ export default function App() {
           <Route path="/register/mentorship" element={<RegisterMentorshipPage />} />
           <Route path="/register/grants" element={<RegisterGrantsPage />} />
           {/* /hub/* : HubGate sends signed-out visitors to /signin?next=...; workspaces also check access server-side */}
+          <Route path="/bootcamp" element={<BootcampPage />} />
+
           <Route path="/hub" element={<HubGate />}>
             <Route index element={<HubIndexPage />} />
             <Route path="choose" element={<HubChoosePage />} />
