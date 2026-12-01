@@ -4,7 +4,7 @@ import './bootcamp.css'
 
 // ---- Content (supplied by the organisers — do not extend) -----------------
 const NOTICE =
-  'The students who attend the workshop in person are the only students who will be getting bonus attendance'
+  'The students who attend the workshop online are the only students who will be getting bonus attendance'
 const FORM_URL = 'https://forms.gle/Y54zBpkJvRaNdFGw6'
 const DEADLINE_ISO = '2026-12-04T23:59:00+05:30'
 const DEADLINE_MS = new Date(DEADLINE_ISO).getTime()
